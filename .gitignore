@@ -1,0 +1,17 @@
+# Ambientes Python locais e copias de seguranca
+.venv/
+.venv_backup*/
+venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+
+# Configuracao local do editor
+.vscode/
+
+# Arquivos locais de credenciais
+.env
+.env.*
+!.env.example

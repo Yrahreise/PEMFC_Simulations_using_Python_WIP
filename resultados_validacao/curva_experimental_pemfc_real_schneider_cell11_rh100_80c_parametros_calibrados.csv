@@ -1,0 +1,10 @@
+parameter,value
+i0,8.058421877614818e-05
+r_contact,0.10968749999999994
+b_conc,0.005
+i_limit,4.102919894557823
+sigma_ref,0.3
+e_offset,0.2065625
+r_electronic,0.0
+r_gdl,0.0
+alpha,1.2
